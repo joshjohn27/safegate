@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://joshjohn27.github.io/safegate/sitemap.xml
